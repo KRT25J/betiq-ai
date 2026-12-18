@@ -1,12 +1,16 @@
+
 name = "betiq-ai"
 main = "src/index.js"
 compatibility_date = "2026-12-18"
 compatibility_flags = ["nodejs_compat"]
 
 [assets]
-directory = "./public"
+directory = "./public/"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
+
+[build]
+command = ""
 
 [[d1_databases]]
 binding = "DB"
@@ -15,6 +19,4 @@ database_id = "73e84dce-10e6-4b0a-97ef-e220f42c00fe"
 migrations_dir = "migrations"
 
 [triggers]
-# Runs every 5 minutes. Worker throttles checks to 30 minutes when no
-# event is in progress. This is polling, not guaranteed real-time delivery.
 crons = ["*/5 * * * *"]
