@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827"><title>BetIQ AI</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header><div class="brand">◈ <b>BetIQ AI</b><span>SPORTS INTELLIGENCE</span></div><div class="status"><i></i> Read-only monitoring</div></header>
+<main>
+  <section class="intro"><div><p class="eyebrow">YOUR SPORTS DATA CENTRE</p><h1>Make decisions with<br><em>better information.</em></h1><p class="muted">Multi-sport fixtures, odds snapshots and paper-betting performance in one place.</p></div><button id="refresh">↻ Refresh data</button></section>
+  <section class="stats">
+    <article><small>EVENTS MONITORED</small><strong id="events">—</strong></article>
+    <article><small>PAPER BETS</small><strong id="bets">—</strong></article>
+    <article><small>WON / LOST</small><strong id="record">—</strong></article>
+    <article><small>NET PAPER UNITS</small><strong id="net">—</strong></article>
+  </section>
+  <section class="panel"><div class="panel-head"><div><p class="eyebrow">LIVE DATA</p><h2>Events & latest odds</h2></div><span class="tag" id="feed">Checking feed…</span></div><div id="event-list" class="empty">Loading events…</div></section>
+  <section class="panel"><div class="panel-head"><div><p class="eyebrow">PERFORMANCE LAB</p><h2>Paper-betting ledger</h2></div><span class="tag">No real wagers</span></div><p class="muted">Record hypothetical selections and settle them to measure model performance without risking money.</p><div id="bet-list" class="empty">No paper bets yet.</div></section>
+  <footer>BetIQ AI · Odds and data availability depend on your configured provider and plan. No predictions or profits are guaranteed.</footer>
+</main>
+<script src="/app.js"></script>
+</body></html>
