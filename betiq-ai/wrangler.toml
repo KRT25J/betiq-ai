@@ -11,7 +11,7 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "betiq-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "73e84dce-10e6-4b0a-97ef-e220f42c00fe"
 migrations_dir = "migrations"
 
 [triggers]
